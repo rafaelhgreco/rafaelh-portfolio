@@ -48,7 +48,7 @@ Read this index first, then open the guide relevant to your task.
 
 The repository still contains the TanStack starter scaffold:
 
-- `src/components/Header.tsx`, `Footer.tsx`, `ThemeToggle.tsx` use PascalCase names and do not follow the feature/shared layout yet.
+- `src/components/ThemeToggle.tsx` uses PascalCase and does not follow the feature/shared layout yet.
 - `src/routes/index.tsx` and `about.tsx` contain page markup directly.
 
 These are **legacy starter files**, not precedent for new code. New code MUST follow these guides. When you touch a starter file for a real task, migrate it to the conventions in the same change when the scope stays reasonable; do not perform a broad unrequested refactor while doing an unrelated task.

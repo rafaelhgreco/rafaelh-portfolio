@@ -100,9 +100,13 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
 	return (
 		<article className="island-shell rounded-2xl p-5">
-			<h2 className="text-base font-semibold text-sea-ink">{project.title}</h2>
-			<p className="text-sm text-sea-ink-soft">{project.summary}</p>
-			<Link to="/projects/$projectId" params={{ projectId: project.id }} className="nav-link">
+			<h2 className="text-base font-semibold text-text">{project.title}</h2>
+			<p className="text-sm text-text-subtle">{project.summary}</p>
+			<Link
+				to="/projects/$projectId"
+				params={{ projectId: project.id }}
+				className="hover-underline text-sm font-semibold text-link"
+			>
 				View project
 			</Link>
 		</article>
@@ -128,7 +132,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
 ## Styling Rules
 
-- Tailwind utilities are the default. Reuse existing semantic color tokens (`text-sea-ink`, `bg-chip-bg`, `border-line`, etc.) and helper classes defined in `src/styles.css` (`page-wrap`, `island-shell`, `island-kicker`, `display-title`, `nav-link`).
+- Tailwind utilities are the default. Reuse existing semantic color tokens (`text-text`, `text-text-subtle`, `bg-box`, `text-link`, `border-line`, etc.) and helper classes defined in `src/styles.css` (`page-wrap`, `island-shell`, `island-kicker`, `display-title`, `hover-underline`).
 - Do not introduce inline `style` except for dynamic values that cannot be expressed with classes (e.g. staggered animation delay).
 - Do not add raw hex colors in components; add a CSS variable + `@theme inline` token in `src/styles.css` when a new role is needed.
 - Theme modes (`light`, `dark`, `auto`) are driven by the `html` class/data attribute and CSS variables. Verify both themes when changing colors/surfaces.

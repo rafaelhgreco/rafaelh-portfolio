@@ -266,7 +266,7 @@ Rules:
 - Organisms/pages may use feature hooks, but still delegate business rules to controllers/use cases.
 - Compose up: never import an organism into an atom/molecule. Shared UI must not import feature UI.
 - Accessibility is part of the component contract: semantic HTML, labels for inputs, `type="button"` on non-submit buttons, keyboard support, visible focus states, `aria-*` only when semantics need help.
-- Styling uses Tailwind utilities and existing design tokens from `src/styles.css` (`sea-ink`, `lagoon`, `chip-bg`, etc.). Avoid new hard-coded hex values; add a semantic token in `styles.css` if a genuinely new color role is needed.
+- Styling uses Tailwind utilities and existing design tokens from `src/styles.css` (`text-text`, `text-text-subtle`, `bg-box`, `text-link`, `text-warning`, `border-line`, etc.). Avoid new hard-coded hex values; add a semantic token in `styles.css` if a genuinely new color role is needed.
 - Keep component files focused: one main exported component per file, small internal subcomponents only when not reusable elsewhere. Extract a child component/molecule instead of growing a 200-line JSX block.
 
 ## 6. React and TanStack Patterns
