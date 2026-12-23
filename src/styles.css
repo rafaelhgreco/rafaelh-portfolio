@@ -141,24 +141,14 @@
     display: inline-flex;
     align-items: center;
     text-decoration: none;
+    text-decoration-color: color-mix(in oklab, currentColor 40%, transparent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
   }
 
-  .hover-underline::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -0.4rem;
-    width: 100%;
-    height: 2px;
-    background: currentColor;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 170ms ease;
-  }
-
-  .hover-underline:hover::after,
-  .hover-underline:focus-visible::after,
-  .hover-underline[aria-expanded="true"]::after {
-    transform: scaleX(1);
+  .hover-underline:hover,
+  .hover-underline:focus-visible,
+  .hover-underline[aria-expanded="true"] {
+    text-decoration-line: underline;
   }
 }
