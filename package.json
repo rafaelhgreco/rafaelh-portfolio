@@ -36,5 +36,19 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "typescript": "^6.0.2"
-  }
+  },
+  "version": "1.0.0",
+  "description": "Welcome to your new TanStack Start app!",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafaelhgreco/rafaelh-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafaelhgreco/rafaelh-portfolio/issues"
+  },
+  "homepage": "https://github.com/rafaelhgreco/rafaelh-portfolio#readme"
 }
