@@ -138,6 +138,14 @@ export function ProjectCard({ project }: ProjectCardProps) {
 - Theme modes (`light`, `dark`, `auto`) are driven by the `html` class/data attribute and CSS variables. Verify both themes when changing colors/surfaces.
 - Keep responsive behavior mobile-first (`sm:`, `md:`, `lg:`), and avoid layout regressions from absolute positioning.
 
+## MSW Mocks
+
+- Handlers live in `src/core/mocks/handlers.ts`; add endpoints there using `http` and `HttpResponse` from `msw`.
+- `src/core/mocks/browser.ts` exports `startMocking()`, which starts the browser worker with `onUnhandledFrame: "bypass"`.
+- `src/client.tsx` is the custom TanStack Start client entry: it awaits `startMocking()` only when `import.meta.env.DEV` is true before hydrating the app, then renders `<StartClient />`. Production builds hydrate directly without loading mocks.
+- The worker script is generated at `public/mockServiceWorker.js` (`pnpm exec msw init public --save`); re-run that command after upgrading `msw`.
+- Features consume mocked endpoints through `src/core/http/http-client.ts` (`httpClient`) with feature services—never direct `fetch` in components/hooks.
+
 ## Migrating Legacy Starter Files
 
 The starter files (`src/components/*.tsx`, page markup inside `src/routes/index.tsx` and `about.tsx`) predate these conventions. Do not copy their style.

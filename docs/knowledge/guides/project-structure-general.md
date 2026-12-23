@@ -12,6 +12,7 @@ src/
 │   ├── guards/
 │   ├── http/
 │   ├── interceptors/
+│   ├── mocks/                  # MSW request handlers and browser worker setup (dev-only)
 │   ├── server/
 │   └── index.ts                # Public facade of core
 ├── shared/                     # Cross-feature, domain-agnostic UI and utilities
@@ -67,6 +68,7 @@ Application-wide infrastructure that is not tied to one feature:
 - configuration (`core/config/`): environment parsing, app constants, typed config
 - HTTP primitives (`core/http/`): fetch wrapper/client, request/response types
 - interceptors and guards (`core/interceptors/`, `core/guards/`): request/response transforms, route/access guards
+- MSW mocks (`core/mocks/`): development-only request handlers (`handlers.ts`) and browser worker bootstrap (`browser.ts`); `public/mockServiceWorker.js` is the generated worker script served by Rsbuild
 - server middleware (`core/server/`): TanStack Start middleware (`createMiddleware`) shared across server functions
 - cross-cutting errors (`core/errors/`): infrastructure-level error types only
 
