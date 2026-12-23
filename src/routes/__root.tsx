@@ -6,6 +6,7 @@ import {
 	Scripts,
 } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
+import profilePicture from "../assets/picture/1795700600211.jpg";
 import ThemeToggle from "../components/ThemeToggle";
 import type { FooterLinkItem, HeaderNavItem } from "../shared";
 import { Footer, Header } from "../shared";
@@ -19,6 +20,10 @@ const HEADER_NAVIGATION = [
 	{
 		label: "About",
 		href: "/about",
+	},
+	{
+		label: "Blog",
+		href: "/blog",
 	},
 	{
 		label: "Docs",
@@ -75,13 +80,18 @@ export const Route = createRootRoute({
 				content: "width=device-width, initial-scale=1",
 			},
 			{
-				title: "TanStack Start Starter",
+				title: "Rafael Henrique",
 			},
 		],
 		links: [
 			{
 				rel: "icon",
-				href: "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E",
+				type: "image/jpeg",
+				href: profilePicture,
+			},
+			{
+				rel: "apple-touch-icon",
+				href: profilePicture,
 			},
 			{
 				rel: "stylesheet",
@@ -106,7 +116,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			</head>
 			<body className="font-sans [overflow-wrap:anywhere] antialiased selection:bg-link/25">
 				<Header
-					title="Rafael H."
+					title="Rafael Henrique"
 					navigation={HEADER_NAVIGATION}
 					actions={<ThemeToggle />}
 				/>

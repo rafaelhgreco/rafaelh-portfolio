@@ -17,9 +17,9 @@ const BASE_CLASSES =
 
 const VARIANT_CLASSES: Record<UnderlineLinkVariant, string> = {
 	title:
-		"display-title text-xl font-bold tracking-tight text-text hover:text-text sm:text-3xl",
-	nav: "text-xs font-semibold text-text-subtle hover:text-text focus-visible:text-text sm:text-sm",
-	menu: "text-sm font-medium text-text-subtle hover:text-text focus-visible:text-text",
+		"display-title text-[26px] leading-[54px] font-normal text-text hover:text-text",
+	nav: "text-[16px] leading-[1.5] font-normal text-header-text hover:text-header-text focus-visible:text-header-text",
+	menu: "text-[16px] leading-[1.5] font-normal not-italic text-header-text hover:text-header-text focus-visible:text-header-text",
 };
 
 export function UnderlineLink({

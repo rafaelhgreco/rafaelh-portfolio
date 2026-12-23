@@ -26,7 +26,7 @@ export function HeaderNavDropdown({
 				aria-haspopup="true"
 				aria-expanded={isOpen}
 				onClick={onToggle}
-				className="hover-underline inline-flex items-center gap-1 rounded-sm text-xs font-semibold whitespace-nowrap text-text-subtle hover:text-text focus-visible:text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-link sm:text-sm"
+				className="hover-underline inline-flex items-center gap-1 rounded-sm text-[16px] leading-[1.5] font-normal whitespace-nowrap text-header-text hover:text-header-text focus-visible:text-header-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-link"
 			>
 				{label}
 				<svg
