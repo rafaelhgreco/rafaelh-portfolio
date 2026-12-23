@@ -1,11 +1,9 @@
-import { TanStackDevtools } from "@tanstack/react-devtools";
 import {
 	createRootRoute,
 	HeadContent,
 	ScriptOnce,
 	Scripts,
 } from "@tanstack/react-router";
-import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import profilePicture from "../assets/picture/1795700600211.jpg";
 import ThemeToggle from "../components/ThemeToggle";
 import type { FooterLinkItem, HeaderNavItem } from "../shared";
@@ -14,29 +12,16 @@ import appCss from "../styles.css?url";
 
 const HEADER_NAVIGATION = [
 	{
-		label: "Home",
-		href: "/",
-	},
-	{
-		label: "About",
-		href: "/about",
-	},
-	{
 		label: "Blog",
 		href: "/blog",
 	},
 	{
-		label: "Docs",
-		items: [
-			{
-				label: "TanStack Start",
-				href: "https://tanstack.com/start/latest/docs/framework/react/overview",
-			},
-			{
-				label: "TanStack Router",
-				href: "https://tanstack.com/router/latest/docs/framework/react/overview",
-			},
-		],
+		label: "Projects",
+		href: "/projects",
+	},
+	{
+		label: "List 100",
+		href: "/list-100",
 	},
 ] satisfies readonly HeaderNavItem[];
 
@@ -55,6 +40,11 @@ const FOOTER_LINKS = [
 		label: "GitHub",
 		href: "https://github.com/rafaelhgreco",
 		icon: "github",
+	},
+	{
+		label: "Instagram",
+		href: "https://www.instagram.com/rafaelgrec0",
+		icon: "instagram",
 	},
 ] satisfies readonly FooterLinkItem[];
 
@@ -117,22 +107,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			<body className="font-sans [overflow-wrap:anywhere] antialiased selection:bg-link/25">
 				<Header
 					title="Rafael Henrique"
+					titleHref="/"
 					navigation={HEADER_NAVIGATION}
 					actions={<ThemeToggle />}
 				/>
 				{children}
 				<Footer links={FOOTER_LINKS} phrases={FOOTER_PHRASES} />
-				<TanStackDevtools
-					config={{
-						position: "bottom-right",
-					}}
-					plugins={[
-						{
-							name: "Tanstack Router",
-							render: <TanStackRouterDevtoolsPanel />,
-						},
-					]}
-				/>
 				<Scripts />
 			</body>
 		</html>

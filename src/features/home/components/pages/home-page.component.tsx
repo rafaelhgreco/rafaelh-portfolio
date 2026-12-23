@@ -1,16 +1,20 @@
 import profilePicture from "#/assets/picture/1795700600211.jpg";
 import { MainLayout, renderAppLink, TextLink } from "#/shared";
 
+const INSTAGRAM_URL = "https://www.instagram.com/rafaelgrec0";
+
 export function HomePage() {
 	return (
-		<MainLayout imageSrc={profilePicture} imageAlt="Foto de Rafael Henrique">
+		<MainLayout
+			imageSrc={profilePicture}
+			imageAlt="Foto de Rafael Henrique"
+			imageHref={INSTAGRAM_URL}
+		>
 			<p className="m-0">
 				I&apos;m Rafael Henrique, a developer focused on building thoughtful web
-				experiences. I work mostly with React and TypeScript, and I care about{" "}
-				<TextLink href="/about" variant="bold" renderLink={renderAppLink}>
-					clean interfaces
-				</TextLink>
-				, accessible interactions, and code that is easy to evolve.
+				experiences. I work mostly with React and TypeScript, and I care about
+				clean interfaces, accessible interactions, and code that is easy to
+				evolve.
 			</p>
 
 			<p className="mt-5 text-text-subtle">

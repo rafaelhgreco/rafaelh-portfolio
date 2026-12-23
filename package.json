@@ -39,7 +39,7 @@
     "typescript": "^6.0.2"
   },
   "version": "1.0.0",
-  "description": "Welcome to your new TanStack Start app!",
+  "description": "Personal portfolio of Rafael Henrique.",
   "main": "index.js",
   "repository": {
     "type": "git",

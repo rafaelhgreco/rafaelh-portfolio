@@ -1,1 +1,1 @@
-export type SocialIconName = "email" | "linkedin" | "github";
+export type SocialIconName = "email" | "linkedin" | "github" | "instagram";

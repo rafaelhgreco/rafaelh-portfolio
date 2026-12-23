@@ -60,6 +60,10 @@
 }
 
 @layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+
   html,
   body,
   #app {
@@ -126,14 +130,6 @@
       color 180ms ease,
       border-color 180ms ease,
       transform 180ms ease;
-  }
-
-  .island-kicker {
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    font-weight: 700;
-    font-size: 0.69rem;
-    color: var(--text-subtle);
   }
 
   .hover-underline {
